@@ -16,3 +16,11 @@ Package.resolved
 !.env.dist
 !*.env.example
 !*.env.template
+# kagami: scopes.yaml is the scope SOURCE and stays tracked; everything else under
+# .kagami/ is generated (scopes.toml cache, runs/, tmp/ shard DBs, history) and never is.
+.kagami/*
+!.kagami/scopes.yaml
+!.kagami/scopes.override.toml
+
+# moto architecture cache: rebuilt by `shi moto build`, never committed.
+.moto-cache/
