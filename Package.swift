@@ -11,8 +11,9 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/FJ-Studios/SwiftMCP.git",
-            from: "0.2.0"
+            from: "0.8.0"
         ),
+        .package(url: "https://github.com/obyw-one/CoreKit.git", from: "0.19.0"),
     ],
     targets: [
         .executableTarget(
@@ -26,6 +27,7 @@ let package = Package(
             name: "shi-mcp-template-referenceSampleTool",
             dependencies: [
                 .product(name: "SwiftMCPCore", package: "SwiftMCP"),
+                .product(name: "CoreKit", package: "CoreKit"),
             ]
         ),
         .testTarget(
